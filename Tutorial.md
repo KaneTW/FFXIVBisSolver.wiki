@@ -25,4 +25,4 @@ Written by [/u/TheCenturion90](https://www.reddit.com/user/TheCenturion90)
 -h |--help Show help information
 ```
 # Using Arguments:
-- Type -> `FFXIVBisSolverCLI -p "C:-----" -X 16060 SMN (this excludes lux from calculation)`
+- Type -> `FFXIVBisSolverCLI -p "C:-----" -X 16060 SMN` (this excludes lux from calculation)
