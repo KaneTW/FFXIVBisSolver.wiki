@@ -14,6 +14,7 @@
 - Need itemID's? -> XIVDB
 
 # Arguments to use with running solver aside from setting path with -p
+```
 -c |--config-path <pathToYaml> Path to configuration YAML file, default to config.yaml
 -X |--exclude <itemId> Item ids of items to exclude from solving
 -m |--min-itemlevel <ilvl> Minimum item level of items to consider. Uses max-20 if not passed.
@@ -21,6 +22,6 @@
 -T |--max-overmeld-tier <tier> The max tier of materia allowed for overmelds
 -s |--solver <solver> Solver to use (default: GLPK)
 -h |--help Show help information
-
+```
 # Using Arguments:
 - Type -> `FFXIVBisSolverCLI -p "C:-----" -X 16060 SMN (this excludes lux from calculation)`
