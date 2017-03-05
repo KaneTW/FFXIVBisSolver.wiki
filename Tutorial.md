@@ -1,3 +1,4 @@
+Written by [/u/TheCenturion90](https://www.reddit.com/user/TheCenturion90)
 # Installation
 
 - Download release from github.
