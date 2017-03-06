@@ -12,4 +12,5 @@
 
  Right now it's all mixed together in the code. Refactoring soon.
 - Unweighted stat requirements are maximized by a small (1e-5) weight that's then removed from the resulting objective after solving
-- If you have more questions, ask me or look in the code. I never studied LP in uni so I'm fairly certain I did dumb things when construction this model.
+
+If you have more questions, ask me or look in the code. I never studied LP in uni so I'm fairly certain I did dumb things when construction this model.
